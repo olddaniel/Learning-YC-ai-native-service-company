@@ -43,7 +43,7 @@ Due reviews, with high-confidence errors first.
 ## Misconceptions log
 | Date | Chunk | Misconception | Corrected | Re-checked later |
 |---|---|---|---|---|
-| 2026-12-16 | 2 | Judged market attractiveness by room for efficiency over in-house staff; ignored the cost of changing behavior and creating a budget | Yes (reframed it himself: serve vs. become) | |
+| 2026-12-16 | 2 | Judged market attractiveness by room for efficiency over in-house staff; ignored the cost of changing behavior and creating a budget | Yes (learner reframed it: serve vs. become) | |
 | 2026-12-17 | 2 | Missed that translation agencies (a) = already-outsourced work; possibly high-confidence error | Feedback given | |
 
 ## Question log
